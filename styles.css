@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap');
+
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    background-color: #303234;
+    font-family: 'Inter', sans-serif;
+}
+
+.logoposition {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 1.2rem 1.5rem;
+  display: flex;
+  align-items: center;
+  background: transparent;
+}
+
+.logo {
+  height: 35px;
+  width: auto;
+}
+
+.navbar-center {
+  position: fixed;
+  top: 1.5rem;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 2rem;
+  z-index: 10;
+}
+
+.navbar-center a {
+  color: white;
+  text-decoration: none;
+  font-weight: 300;
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.navbar-center a:hover {
+  opacity: 0.6;
+}
+
+.page {
+    color: white;
+    height: 100%;
+    position: relative;
+}
+
+.centered {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+}
+
+.title {
+    font-family: "Archivo Black", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 13rem;
+    margin: 0;
+    color: #E5383B;
+    letter-spacing: -0.06em;
+    white-space: nowrap;
+    display: inline-block;
+    line-height: 0.9;
+}
+
+.footer-center {
+  position: fixed;
+  bottom: 1rem;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 2rem;
+  z-index: 10;
+  color: white;
+  font-weight: 300;
+}
+
+.bottom-left {
+    position: fixed;
+    bottom: 2rem;
+    left: 1.5rem;
+    color: white;
+    font-weight: 300;
+    font-size: 0.8rem;
+    z-index: 10;
+}
