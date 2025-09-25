@@ -1,12 +1,15 @@
 @import url('https://fonts.googleapis.com/css2?family=Archivo+Black&display=swap');
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap');
 
+* { box-sizing: border-box; } /* makes element widths and heights include padding and borders - makes sizing easier */
+
 body, html {
-    margin: 0;
-    padding: 0;
-    height: 100%;
-    background-color: #303234;
-    font-family: 'Inter', sans-serif;
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background-color: #303234;
+  font-family: 'Inter', sans-serif;
+  overflow-x: hidden;
 }
 
 .logoposition {
@@ -48,9 +51,9 @@ body, html {
 }
 
 .page {
-    color: white;
-    height: 100%;
-    position: relative;
+  color: white;
+  height: 100vh;
+  position: relative;
 }
 
 .centered {
@@ -62,16 +65,18 @@ body, html {
 }
 
 .title {
-    font-family: "Archivo Black", sans-serif;
-    font-weight: 400;
-    font-style: normal;
-    font-size: 13rem;
-    margin: 0;
-    color: #E5383B;
-    letter-spacing: -0.06em;
-    white-space: nowrap;
-    display: inline-block;
-    line-height: 0.9;
+  font-family: "Archivo Black", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  font-size: clamp(5rem, 12vw, 13rem);
+  margin: 0;
+  color: #E5383B;
+  letter-spacing: -0.06em;
+  white-space: nowrap;
+  display: inline-block;
+  line-height: 0.9;
+  max-width: 90vw;
+  word-break: break-word;
 }
 
 .footer-center {
@@ -80,6 +85,7 @@ body, html {
   left: 50%;
   transform: translateX(-50%);
   display: flex;
+  text-align: center;
   gap: 2rem;
   z-index: 10;
   color: white;
